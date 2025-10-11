@@ -1,24 +1,3 @@
-# README
+# DOABLE - A Todo App
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
-
-Things you may want to cover:
-
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+A demonstration of how Ruby on Rails accelerates development from idea to Minimum Viable Product (MVP) by leveraging its powerful conventions. Watch the [10-part video tutorial to help you quickly get building with Rails, hosted by @typecraft_dev.](https://youtube.com/playlist?list=PLHFP2OPUpCeZcPutT9yn4-e0bMmrn5Gd1)
